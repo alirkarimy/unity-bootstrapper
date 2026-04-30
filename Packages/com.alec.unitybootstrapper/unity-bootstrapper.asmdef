@@ -1,0 +1,17 @@
+{
+    "name": "unity-bootstrapper",
+    "rootNamespace": "",
+    "references": [
+        "GUID:84d7288bc1c880b4386d430af7c43b88",
+        "GUID:9c640a58f2e0db141b0e87cea61a002e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

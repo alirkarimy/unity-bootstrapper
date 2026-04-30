@@ -1,0 +1,37 @@
+{
+  "name": "com.alec.unitybootstrapper",
+  "version": "1.0.1",
+  "displayName": "Unity Bootstrapper",
+  "description": "A robust solution for bootstrapping operations in unity game",
+  "unity": "6.3",
+  "documentationUrl": "https://github.com/alirkarimy/unity-bootstrapper/wiki",
+  "changelogUrl": "https://github.com/alirkarimy/unity-bootstrapper/releases",
+  "licensesUrl": "https://github.com/alirkarimy/unity-bootstrapper/blob/main/LICENSE",
+  "keywords": [
+    "unity",
+    "loading",
+    "splash",
+    "boot",
+    "bootstrap"
+  ],
+  "author": {
+    "name": "Alec Karimi",
+    "email": "ali.r.karimy@gmail.com",
+    "url": "https://zfungames.com"
+  },
+  "dependencies": {
+    "com.alec.apihandler": "1.0.7",
+    "com.tivadar.best.socketio": "3.0.4"
+  },
+  "samples": [
+    {
+      "displayName": "Simple Bootstraooing Example",
+      "description": "Bootstrapping some network requests with error handling",
+      "path": "Samples~"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alirkarimy/unity-bootstrapper.git"
+  }
+}

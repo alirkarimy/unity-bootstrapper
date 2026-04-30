@@ -1,5 +1,14 @@
 {
   "dependencies": {
+    "com.alec.unitybootstrapper": {
+      "version": "file:com.alec.unitybootstrapper",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.alec.apihandler": "1.0.7",
+        "com.tivadar.best.socketio": "3.0.4"
+      }
+    },
     "com.alec.apihandler": {
       "version": "file:com.alec.apihandler",
       "depth": 0,
